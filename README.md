@@ -5,7 +5,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira%20Code&weight=500&size=22&pause=1000&color=10B981&center=true&vCenter=true&width=600&height=48&lines=Java%20%7C%20Data%20Structures%20%26%20Algorithms;Full-Stack%20Web%20Developer;Building%20Real-World%20Projects;Always%20Learning%20%26%20Exploring%20%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
-<h3 align="center">Computer Science Student | Learning & Exploring</h3>
+<h3 align="center">BE CSE Student | Java & DSA | Full-Stack Web Developer | Learning & Exploring</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=AnushkaJuneja18&label=Profile%20views&color=0e75b6&style=flat" alt="AnushkaJuneja18" />
